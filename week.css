@@ -1,0 +1,59 @@
+.planner{border:1px solid #363639;border-radius:16px;background:#111214;padding:clamp(14px,3vw,30px);margin:0 0 30px}
+.sportswitch,.splits,.talk{display:flex;flex-wrap:wrap;gap:8px}
+.sportswitch{margin:22px 0 13px}
+.sportswitch button,.splits button,.talk button{border:1px solid #404044;background:#1b1c1f;color:#eee;font-size:14px;line-height:1.35;padding:10px 14px}
+.sportswitch button[aria-pressed=true]{background:white;color:#121212;border-color:white}
+.splits button{border-radius:25px;font-size:13px}
+.splits button[aria-pressed=true]{color:#ff999a;background:#351718;border-color:#ea545b}
+.planner>p{margin:19px 0;max-width:810px}
+.day{display:grid;grid-template-columns:14% 22% 1fr;align-items:center;border-top:1px solid #333;padding:14px 0}
+.day>span{color:#aaa;font-size:15px}
+.day.easy{color:#aaa;font-size:14px;padding:10px 0}
+.day:not(.easy)>b{border-left:3px solid #ef4e55;padding-left:12px}
+.day>div{display:flex;gap:7px;flex-wrap:wrap}
+.day button{color:white;background:#25272a;font-weight:normal;font-size:14px;padding:8px 10px}
+.day button:hover,.talk button:hover{background:#444}
+.disclaimer,.readPaper{font-size:14px;color:#aaa}
+.readPaper{display:inline-block;margin-top:17px}
+.planner a,.readPaper:hover{color:#ff969a}
+#refs h3{font-size:21px;margin:32px 0 15px}
+#refs .ref{font-size:16px;gap:12px}
+.fuel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:4px 0 20px}
+.fuel article{background:#141516;border-radius:12px;padding:22px}
+.fuel h4{margin:0;font-size:19px}
+.fuel p{margin-bottom:0;line-height:1.65}
+.weekStrip{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:0 14px 10px}
+.weekStrip span{text-align:center;padding:6px 0;border-radius:5px;background:#24262a;font-size:13px;color:#bbb}
+.weekStrip .current{background:var(--accent);color:#101010;font-weight:bold}
+.weekStrip .cleared{color:var(--accent)}
+.arcade .scene canvas{max-height:38dvh}
+.gear{position:absolute;left:10px;bottom:8px;font-size:13px;background:#101114ec;color:var(--accent);padding:6px 10px;border-radius:5px}
+.arcade .gameActions .action{white-space:normal;line-height:1.4}
+.talk:not(:empty){padding-top:12px}
+.talk button{flex:1 1 44%;text-align:left;border-left:3px solid var(--accent)}
+.arcade .gamePrompt{font-size:15px}
+.arcade .speaker{line-height:1.5}
+@media(max-width:800px){
+ .day{grid-template-columns:35% 1fr;row-gap:10px}
+ .day>div{grid-column:1/-1}
+ .day>div:empty{display:none}
+ .day button{font-size:13px}
+ .fuel{grid-template-columns:1fr}
+ .sportswitch button,.splits button{font-size:12px;padding:8px}
+ .sportswitch,.splits{gap:5px}
+ .talk button{font-size:13px;padding:9px}
+ .weekStrip span{font-size:11px}
+ .arcade .scene canvas{max-height:32dvh}
+ .arcade .gamePanel{padding:12px}
+ .gear{font-size:11px}
+}
+@media(max-height:510px) and (orientation:landscape){
+ .arcade .weekStrip{grid-column:1/-1}
+ .arcade .scene canvas{max-height:62dvh}
+ .arcade .gamePanel{max-height:64dvh;overflow:auto}
+}
+.report{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.report div{background:#202125;border-radius:7px;padding:9px;display:grid;gap:6px;font-size:13px}
+.report meter{width:100%;height:12px}
+.report meter::-webkit-meter-optimum-value{background:var(--accent)}
+.report span{color:#ddd;font-size:12px}

@@ -1,0 +1,30 @@
+.atlasLayout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.atlasFrame{background:#111215;border:1px solid #313236;border-radius:15px;overflow:hidden}
+.atlasStage{position:relative;background:radial-gradient(ellipse,#25262a,#0e0f12 72%)}
+.atlasStage canvas{display:block;width:100%;height:auto;max-width:465px;margin:auto;touch-action:none;cursor:grab}
+.atlasLabel,.atlasZoom{position:absolute;top:14px;right:14px}
+.atlasLabel{left:14px;right:auto;pointer-events:none;color:#fff;background:#111c;font:700 13px Arial;padding:7px 10px;border-radius:6px;border-left:3px solid var(--red)}
+.atlasZoom{display:grid;gap:6px}
+.atlasLayout button,.atlasInfo select{font:700 14px Arial;background:#1c1d20;color:#eee;border:1px solid #3b3c40;border-radius:6px;padding:11px 14px}
+.atlasZoom button{width:40px;height:40px;padding:0;font-size:21px}
+.atlasViews,.atlasParts{display:flex;gap:6px;flex-wrap:wrap}
+.atlasViews{justify-content:center;padding:12px 5px 0}
+.atlasLayout p{font-size:14px;margin:14px 0 0;color:#bababe}
+.atlasFrame p{text-align:center;padding:0 12px 18px}
+.atlasInfo select{width:100%;font-size:17px;display:block;margin:10px 0;padding:14px}
+.atlasInfo small,.supps .physical{color:#ff7377}
+.atlasResult{margin-top:26px}
+.atlasResult h3{display:flex;align-items:center;justify-content:space-between;margin:10px 0 15px;font-size:clamp(24px,3vw,40px)}
+.atlasResult h3 span{font-size:14px;letter-spacing:0;color:#ccc}
+.atlasMoves{max-height:248px;overflow:auto;scrollbar-color:#666 #141414}
+.atlasMoves button{display:flex;justify-content:space-between;text-align:left;width:100%;background:none;border:0;border-top:1px solid #333;border-radius:0;padding:14px 8px;font-size:16px}
+.atlasMoves i{color:#ff666b;font-style:normal}
+.atlasLayout button:hover,.atlasLayout button[aria-pressed=true]{border-color:#ff6268;background:#30181a}
+@media(max-width:780px){
+ .atlasLayout{grid-template-columns:minmax(0,1fr);gap:14px}
+ .atlasStage canvas{max-width:min(315px,40dvh)}
+ .atlasViews button,.atlasParts button{padding:10px;font-size:13px}
+ .atlasResult{margin-top:15px}.atlasLabel{top:7px;left:6px;font-size:11px}
+ .atlasZoom{top:8px;right:6px}.atlasFrame p{margin-top:8px;padding-bottom:10px}
+ .hero .goStudio{margin:10px 10px 5px 0}
+}

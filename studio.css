@@ -1,0 +1,55 @@
+.goStudio{display:inline-block;margin:12px 16px;color:#eee;font-size:15px;font-weight:bold}.copyPlan{margin-top:12px}
+.launchers,.episodes,.medals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.launchers button,.studio button,.studioLink,.medals span{background:#19191b;color:white;border:1px solid #38383a;border-radius:8px;padding:10px 14px}
+.launchers button{display:grid;text-align:left;gap:16px;padding:22px}
+.launchers b{font-size:22px;letter-spacing:-.035em}
+.launchers span,.medals small{color:#bbb;font-weight:400;font-size:13px}
+.launchers small,.studio small,.studio a,.studio .earned{color:var(--accent,#ff7378)}
+.studio button:hover,.launchers button:hover,.studioLink:hover,.studio [aria-pressed=true],.studio .earned{border-color:var(--accent,#ff5353);background:#242426}
+.studio .line,.slot>div{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}
+.studio input,.studio textarea,.studio select{border:1px solid #464646;background:#18181a;border-radius:6px;padding:11px;color:white;font:inherit;min-width:0;max-width:100%}
+.studio select,.studio input,.studio textarea{width:100%}
+.studio .line input,.studio .line select{flex:1 1 160px}
+.studio .addMove,.studio .goIn,.studio .desk .line button:first-child{background:#fff;color:#111}
+.studio button:disabled{opacity:.54;cursor:default}
+.studio p{margin:6px 0 18px}
+.studio h3{margin:16px 0;font-size:clamp(20px,3vw,29px)}
+.plannerGrid,.duel,.diary>div{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:15px}
+.slot,.desk article,.diary>div{padding:10px 0;border-top:1px solid #333}
+.slot.active{border-color:#ff4248}
+.slot>div span{flex:1;cursor:grab}
+.slot select{width:auto;font-size:13px;padding:6px}
+.slot>div button{padding:7px 10px}
+.plannerGrid aside{align-self:start;position:sticky;top:75px}
+.duel{grid-template-columns:repeat(2,minmax(0,1fr))}
+.duel canvas{width:100%;margin:10px 0;border-radius:8px}
+.studio progress{width:100%;height:10px;margin:18px 0}
+.studio progress,.studio input{accent-color:var(--accent,#ff4248)}
+.paper{display:none}
+.profile{padding:22px;border-radius:10px;background:linear-gradient(90deg,#080808f5,#09090987),var(--picture) center/cover}
+.profile>div{max-width:480px}
+.profile p{color:#eee}
+.profile input{width:180px}
+.diary>div{grid-template-columns:100px 1fr auto;font-size:14px}
+.diary span{color:#ccc}
+.diary label{display:block;margin-top:15px}
+.medals small{letter-spacing:0;font:12px Arial;text-transform:none}
+.medals{margin-bottom:24px}
+.studio .wipe{font-size:13px;color:#ccc}
+@media(max-width:950px){.launchers,.episodes,.medals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){
+ .plannerGrid{grid-template-columns:1fr}.plannerGrid aside{position:static}
+ .duel{gap:8px}.duel select,.duel p,.duel small{font-size:13px;letter-spacing:0;overflow-wrap:anywhere}.duel select{padding:10px 2px}
+ .diary>div{grid-template-columns:1fr auto;gap:4px}.diary span{grid-row:2;grid-column:span 2}
+ .launchers button{padding:13px;gap:10px}.launchers b{font-size:17px;overflow-wrap:anywhere}
+ .studio .dialogHead{flex-wrap:nowrap}.studio .dialogHead button{white-space:nowrap}
+ .slot>div{font-size:14px;gap:5px}.slot select{width:100px}.episodes button{padding:10px 5px}
+ .gameHead{flex-wrap:wrap;gap:6px}.gameHead strong{font-size:13px}
+}
+@media print{
+ body:has(.paper),body:has(.paper) dialog.studio{position:static!important;display:block!important;overflow:visible!important;max-height:none!important;height:auto!important;width:auto!important;max-width:none!important;background:white!important;color:black!important;margin:0;padding:0;border:none}
+ body:has(.paper)>:not(dialog),.studio:has(.paper) .dialogHead,.desk:has(.paper)>:not(.paper){display:none!important}
+ dialog::backdrop{background:transparent;backdrop-filter:none}
+ .studio .paper{display:block}.paper h1{font:700 22pt Arial;letter-spacing:0;transform:none;margin:0 0 12pt}
+ .studio .paper p,.studio .paper h3{color:black;font-size:11pt;margin:5pt 0}.studio .paper h3{border-top:1px solid #aaa;padding-top:6pt}
+}
