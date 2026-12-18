@@ -99,3 +99,14 @@ Klavye için boşluk eylem tuşu, A ve D veya yön okları yürüyüş tuşları
 street.js sporcuları, kıyafetleri, antrenörleri ve üç mekânı Canvas 2D ile geometrik şekillerden çizer. Sabit arka planı bellekte tekrar kullanır. 3B istasyonlarda bench.js ve fitness.js karakterin ve ekipmanın boyutunu ilerleme verisinden hesaplar. Çizim yavaşladığında yalnızca oyun içindeki 3B görüntünün piksel sayısı azaltılır. Hareket zamanlaması geçen süreye göre hesaplanır. sound.js metal disk çarpması, adım, sinyal, hata ve başarı efektlerini Web Audio API ile üretir. Harici ses dosyası ve seslendirme yoktur. chapters.js karşılaşmaları, coach.js oyun durumlarını yönetir.
 
 Isınma birkaç dokunuşla anlatılan bir oyun mekaniğidir. Seviyeler, fiziksel değişim ve dört haftalık süre gerçek bir kilo hedefi veya antrenman önerisi değildir. Isınma ve ağrıda durma konularında başvurulan genel bilgilendirme [American Academy of Pediatrics, Strength Training](https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx).
+## Yapay Zekâ Kullanımı ve Örnek Prompt
+
+Projenin geliştirilmesinde ChatGPT'den tasarım, kodlama ve içerik oluşturma aşamalarında destek alınmıştır.
+
+### Örnek Prompt
+
+"HTML, CSS ve JavaScript kullanarak modern, mobil uyumlu ve etkileşimli bir fitness rehberi web sitesi oluştur. Sitede Fitness, Calisthenics ve Powerlifting olmak üzere üç farklı spor branşı bulunsun. Her branş için antrenman programları, egzersiz açıklamaları ve eğitici içerikler hazırla.
+
+Ayrıca kullanıcıların bir karakteri yönettiği hikâye tabanlı bir oyun ekle. Karakter antrenman yaptıkça gelişsin, ağırlıkları zamanla artsın ve spor eğitmeni tarafından yönlendirilsin. Oyunda ısınmanın önemi, yanlış ağırlık seçimi, motivasyon kaybı ve doğru antrenman teknikleri gibi konular işlensin.
+
+Web sitesi Türkçe ve İngilizce dil desteğine sahip olsun. Tasarım modern, kullanıcı dostu ve telefon ekranlarına uyumlu olsun."
